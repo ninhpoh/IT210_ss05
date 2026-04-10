@@ -1,0 +1,7 @@
+lỗi sai 1
+        resolver.setPrefix("/WEB-INF/views");
+        do dùng thymleft cấu trúc thư mục thường là /WEB-INF/templates/... nên có thể sẽ không tìm thấy file
+
+lỗi sai 2
+        resolver.setSuffix(".jps");
+        do dùng thymleft cấu trúc thư mục thường các file web se dùng định dạng đuôi .html nên có thể sẽ không tìm thấy file

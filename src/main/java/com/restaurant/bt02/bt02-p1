@@ -1,0 +1,9 @@
+input -----> output
+
+Request từ client (/dish-list)	------>  Model chứa List
+
+List (ví dụ: 3 món ăn) ------>	Truyền sang View
+
+                            - Bảng danh sách món ăn
+Nhận List từ Model ----->   - Nếu isAvailable=false → chữ đỏ "Hết hàng"
+                            - Nếu danh sách rỗng → thông báo cập nhật
